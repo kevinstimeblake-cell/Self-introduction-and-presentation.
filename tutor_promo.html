@@ -1,0 +1,1087 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>DSE 中文科 / 中史科 專業私人補習</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700;900&family=Noto+Serif+TC:wght@400;600;700;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary: #1a3a5c;
+            --primary-light: #2a5a8c;
+            --accent: #c8a45c;
+            --accent-light: #e8d49c;
+            --bg-cream: #faf8f4;
+            --bg-white: #ffffff;
+            --text-dark: #2c2c2c;
+            --text-medium: #555555;
+            --text-light: #888888;
+            --border: #e8e4dc;
+            --success: #2d8a4e;
+            --gradient-gold: linear-gradient(135deg, #c8a45c 0%, #e8d49c 50%, #c8a45c 100%);
+            --shadow-soft: 0 2px 20px rgba(26, 58, 92, 0.08);
+            --shadow-medium: 0 4px 30px rgba(26, 58, 92, 0.12);
+            --shadow-strong: 0 8px 40px rgba(26, 58, 92, 0.16);
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Noto Sans TC', sans-serif;
+            background: var(--bg-cream);
+            color: var(--text-dark);
+            line-height: 1.8;
+            -webkit-font-smoothing: antialiased;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, #1a3a5c 0%, #2a5a8c 40%, #1a3a5c 100%);
+            color: white;
+            padding: 60px 20px 50px;
+            text-align: center;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero::before {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -50%;
+            width: 200%;
+            height: 200%;
+            background: radial-gradient(circle at 30% 50%, rgba(200, 164, 92, 0.1) 0%, transparent 50%),
+                        radial-gradient(circle at 70% 50%, rgba(255, 255, 255, 0.05) 0%, transparent 50%);
+            animation: shimmer 8s ease-in-out infinite;
+        }
+
+        @keyframes shimmer {
+            0%, 100% { transform: translateX(-5%) translateY(-5%); }
+            50% { transform: translateX(5%) translateY(5%); }
+        }
+
+        .hero-content {
+            position: relative;
+            z-index: 1;
+            max-width: 680px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-block;
+            background: rgba(200, 164, 92, 0.2);
+            border: 1px solid rgba(200, 164, 92, 0.4);
+            color: var(--accent-light);
+            padding: 6px 20px;
+            border-radius: 50px;
+            font-size: 13px;
+            font-weight: 500;
+            letter-spacing: 2px;
+            margin-bottom: 20px;
+            text-transform: uppercase;
+        }
+
+        .hero h1 {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 36px;
+            font-weight: 900;
+            line-height: 1.3;
+            margin-bottom: 12px;
+            letter-spacing: 1px;
+        }
+
+        .hero h1 span {
+            background: var(--gradient-gold);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+        }
+
+        .hero-subtitle {
+            font-size: 16px;
+            color: rgba(255,255,255,0.75);
+            font-weight: 300;
+            margin-bottom: 28px;
+            line-height: 1.7;
+        }
+
+        .hero-stats {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            flex-wrap: wrap;
+        }
+
+        .hero-stat {
+            text-align: center;
+        }
+
+        .hero-stat-number {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 32px;
+            font-weight: 900;
+            color: var(--accent);
+            display: block;
+            line-height: 1.2;
+        }
+
+        .hero-stat-label {
+            font-size: 12px;
+            color: rgba(255,255,255,0.6);
+            letter-spacing: 1px;
+        }
+
+        /* ===== CONTAINER ===== */
+        .container {
+            max-width: 720px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        /* ===== TRUST BANNER ===== */
+        .trust-banner {
+            background: white;
+            border-bottom: 1px solid var(--border);
+            padding: 16px 20px;
+        }
+
+        .trust-items {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 24px;
+            flex-wrap: wrap;
+            max-width: 720px;
+            margin: 0 auto;
+        }
+
+        .trust-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: var(--text-medium);
+        }
+
+        .trust-icon {
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            flex-shrink: 0;
+        }
+
+        .trust-icon.green { background: #e8f5e9; color: #2d8a4e; }
+        .trust-icon.blue { background: #e3f2fd; color: #1565c0; }
+        .trust-icon.gold { background: #fff8e1; color: #f57f17; }
+
+        /* ===== SECTION STYLES ===== */
+        .section {
+            padding: 40px 0;
+        }
+
+        .section-header {
+            text-align: center;
+            margin-bottom: 32px;
+        }
+
+        .section-tag {
+            display: inline-block;
+            font-size: 11px;
+            font-weight: 600;
+            letter-spacing: 3px;
+            text-transform: uppercase;
+            color: var(--accent);
+            margin-bottom: 8px;
+        }
+
+        .section-title {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 26px;
+            font-weight: 700;
+            color: var(--primary);
+            line-height: 1.4;
+        }
+
+        .section-divider {
+            width: 40px;
+            height: 3px;
+            background: var(--gradient-gold);
+            margin: 12px auto 0;
+            border-radius: 2px;
+        }
+
+        /* ===== ABOUT TEACHER ===== */
+        .about-card {
+            background: white;
+            border-radius: 16px;
+            padding: 32px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border);
+        }
+
+        .about-intro {
+            font-size: 15px;
+            color: var(--text-medium);
+            line-height: 2;
+            margin-bottom: 24px;
+        }
+
+        .credential-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+        }
+
+        .credential-item {
+            display: flex;
+            align-items: flex-start;
+            gap: 10px;
+            padding: 14px 16px;
+            background: var(--bg-cream);
+            border-radius: 10px;
+            font-size: 14px;
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        .credential-icon {
+            font-size: 18px;
+            flex-shrink: 0;
+            margin-top: 1px;
+        }
+
+        /* ===== COURSE CARDS ===== */
+        .course-card {
+            background: white;
+            border-radius: 16px;
+            overflow: hidden;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border);
+            margin-bottom: 20px;
+        }
+
+        .course-header {
+            padding: 20px 28px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            cursor: pointer;
+            transition: background 0.2s;
+        }
+
+        .course-header:hover {
+            background: #faf8f4;
+        }
+
+        .course-header-left {
+            display: flex;
+            align-items: center;
+            gap: 14px;
+        }
+
+        .course-icon {
+            width: 44px;
+            height: 44px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 20px;
+            flex-shrink: 0;
+        }
+
+        .course-icon.chinese { background: linear-gradient(135deg, #fee2e2, #fecaca); }
+        .course-icon.history { background: linear-gradient(135deg, #dbeafe, #bfdbfe); }
+
+        .course-name {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--primary);
+        }
+
+        .course-level {
+            font-size: 13px;
+            color: var(--text-light);
+        }
+
+        .course-toggle {
+            font-size: 20px;
+            color: var(--text-light);
+            transition: transform 0.3s;
+        }
+
+        .course-body {
+            padding: 0 28px 24px;
+            border-top: 1px solid var(--border);
+        }
+
+        .course-feature-list {
+            list-style: none;
+            padding: 20px 0 0;
+        }
+
+        .course-feature-list li {
+            position: relative;
+            padding: 8px 0 8px 28px;
+            font-size: 14.5px;
+            color: var(--text-dark);
+            line-height: 1.7;
+        }
+
+        .course-feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            top: 8px;
+            width: 20px;
+            height: 20px;
+            background: #e8f5e9;
+            color: var(--success);
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 11px;
+            font-weight: 700;
+        }
+
+        .course-highlight {
+            margin-top: 16px;
+            padding: 14px 18px;
+            background: linear-gradient(135deg, #fffbeb, #fef3c7);
+            border-radius: 10px;
+            border-left: 3px solid var(--accent);
+            font-size: 13.5px;
+            color: #92400e;
+            line-height: 1.7;
+        }
+
+        /* ===== SERVICE PROMISE ===== */
+        .promise-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 14px;
+        }
+
+        .promise-card {
+            background: white;
+            border-radius: 14px;
+            padding: 24px 20px;
+            text-align: center;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border);
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+
+        .promise-card:hover {
+            transform: translateY(-2px);
+            box-shadow: var(--shadow-medium);
+        }
+
+        .promise-emoji {
+            font-size: 28px;
+            margin-bottom: 10px;
+        }
+
+        .promise-title {
+            font-weight: 700;
+            font-size: 14px;
+            color: var(--primary);
+            margin-bottom: 6px;
+        }
+
+        .promise-desc {
+            font-size: 12.5px;
+            color: var(--text-medium);
+            line-height: 1.6;
+        }
+
+        /* ===== PRICING ===== */
+        .pricing-section {
+            background: linear-gradient(135deg, #1a3a5c 0%, #2a5a8c 100%);
+            border-radius: 20px;
+            padding: 36px 28px;
+            color: white;
+            margin: 0 0 20px;
+        }
+
+        .pricing-section .section-tag {
+            color: var(--accent-light);
+        }
+
+        .pricing-section .section-title {
+            color: white;
+        }
+
+        .pricing-section .section-divider {
+            margin-bottom: 28px;
+        }
+
+        .pricing-table {
+            width: 100%;
+            border-collapse: separate;
+            border-spacing: 0 8px;
+        }
+
+        .pricing-table tr {
+            background: rgba(255,255,255,0.08);
+            border-radius: 10px;
+            transition: background 0.2s;
+        }
+
+        .pricing-table tr:hover {
+            background: rgba(255,255,255,0.14);
+        }
+
+        .pricing-table td {
+            padding: 16px 20px;
+            font-size: 15px;
+        }
+
+        .pricing-table td:first-child {
+            border-radius: 10px 0 0 10px;
+            font-weight: 500;
+        }
+
+        .pricing-table td:last-child {
+            border-radius: 0 10px 10px 0;
+            text-align: right;
+            font-family: 'Noto Serif TC', serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--accent);
+        }
+
+        .pricing-table td:last-child span {
+            font-size: 13px;
+            font-weight: 400;
+            color: rgba(255,255,255,0.5);
+            font-family: 'Noto Sans TC', sans-serif;
+        }
+
+        .pricing-notes {
+            margin-top: 20px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+        }
+
+        .pricing-note {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 13px;
+            color: rgba(255,255,255,0.7);
+            background: rgba(255,255,255,0.06);
+            padding: 10px 14px;
+            border-radius: 8px;
+        }
+
+        .pricing-note-icon {
+            font-size: 14px;
+        }
+
+        /* ===== TESTIMONIAL ===== */
+        .testimonial-card {
+            background: white;
+            border-radius: 16px;
+            padding: 28px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border);
+            margin-bottom: 14px;
+            position: relative;
+        }
+
+        .testimonial-card::before {
+            content: '"';
+            position: absolute;
+            top: 16px;
+            left: 24px;
+            font-family: 'Noto Serif TC', serif;
+            font-size: 48px;
+            color: var(--accent-light);
+            line-height: 1;
+        }
+
+        .testimonial-text {
+            font-size: 14.5px;
+            color: var(--text-medium);
+            line-height: 1.8;
+            padding-left: 32px;
+            font-style: italic;
+        }
+
+        .testimonial-author {
+            margin-top: 12px;
+            padding-left: 32px;
+            font-size: 13px;
+            font-weight: 600;
+            color: var(--primary);
+        }
+
+        .testimonial-result {
+            display: inline-block;
+            background: #e8f5e9;
+            color: var(--success);
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 600;
+            margin-left: 8px;
+        }
+
+        /* ===== CTA ===== */
+        .cta-section {
+            text-align: center;
+            padding: 40px 0 50px;
+        }
+
+        .cta-box {
+            background: white;
+            border-radius: 20px;
+            padding: 36px 28px;
+            box-shadow: var(--shadow-medium);
+            border: 2px solid var(--accent-light);
+        }
+
+        .cta-title {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 22px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 10px;
+        }
+
+        .cta-desc {
+            font-size: 14px;
+            color: var(--text-medium);
+            margin-bottom: 24px;
+            line-height: 1.7;
+        }
+
+        .cta-buttons {
+            display: flex;
+            gap: 12px;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .cta-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            padding: 14px 28px;
+            border-radius: 50px;
+            font-size: 15px;
+            font-weight: 600;
+            text-decoration: none;
+            transition: all 0.2s;
+        }
+
+        .cta-btn.primary {
+            background: var(--primary);
+            color: white;
+        }
+
+        .cta-btn.primary:hover {
+            background: var(--primary-light);
+            transform: translateY(-1px);
+            box-shadow: 0 4px 15px rgba(26, 58, 92, 0.3);
+        }
+
+        .cta-btn.secondary {
+            background: var(--bg-cream);
+            color: var(--primary);
+            border: 1px solid var(--border);
+        }
+
+        .cta-btn.secondary:hover {
+            background: #f0ece4;
+        }
+
+        /* ===== FOOTER ===== */
+        .footer {
+            text-align: center;
+            padding: 24px 20px;
+            font-size: 12px;
+            color: var(--text-light);
+            border-top: 1px solid var(--border);
+        }
+
+        .footer-note {
+            margin-top: 6px;
+            color: #c0392b;
+            font-weight: 600;
+            font-size: 12px;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 600px) {
+            .hero h1 { font-size: 28px; }
+            .hero-stats { gap: 20px; }
+            .hero-stat-number { font-size: 26px; }
+            .credential-grid { grid-template-columns: 1fr; }
+            .promise-grid { grid-template-columns: 1fr; }
+            .pricing-notes { grid-template-columns: 1fr; }
+            .pricing-table td:last-child { font-size: 18px; }
+            .course-body { padding: 0 20px 20px; }
+            .course-header { padding: 16px 20px; }
+        }
+
+        /* ===== ANIMATIONS ===== */
+        .fade-in {
+            opacity: 0;
+            transform: translateY(20px);
+            transition: opacity 0.6s ease, transform 0.6s ease;
+        }
+
+        .fade-in.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        /* ===== METHODOLOGY SECTION ===== */
+        .method-timeline {
+            position: relative;
+            padding-left: 30px;
+        }
+
+        .method-timeline::before {
+            content: '';
+            position: absolute;
+            left: 10px;
+            top: 0;
+            bottom: 0;
+            width: 2px;
+            background: linear-gradient(to bottom, var(--accent), var(--primary));
+            border-radius: 1px;
+        }
+
+        .method-step {
+            position: relative;
+            margin-bottom: 24px;
+            background: white;
+            border-radius: 12px;
+            padding: 20px 22px;
+            box-shadow: var(--shadow-soft);
+            border: 1px solid var(--border);
+        }
+
+        .method-step::before {
+            content: '';
+            position: absolute;
+            left: -26px;
+            top: 24px;
+            width: 12px;
+            height: 12px;
+            background: var(--accent);
+            border-radius: 50%;
+            border: 3px solid var(--bg-cream);
+        }
+
+        .method-step-num {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 11px;
+            font-weight: 700;
+            color: var(--accent);
+            letter-spacing: 2px;
+            text-transform: uppercase;
+            margin-bottom: 4px;
+        }
+
+        .method-step-title {
+            font-weight: 700;
+            font-size: 15px;
+            color: var(--primary);
+            margin-bottom: 4px;
+        }
+
+        .method-step-desc {
+            font-size: 13.5px;
+            color: var(--text-medium);
+            line-height: 1.7;
+        }
+
+        /* ===== INTENSIVE BANNER ===== */
+        .intensive-banner {
+            background: linear-gradient(135deg, #fef3c7, #fde68a);
+            border: 2px solid var(--accent);
+            border-radius: 16px;
+            padding: 28px;
+            text-align: center;
+            margin-top: 20px;
+        }
+
+        .intensive-badge {
+            display: inline-block;
+            background: var(--primary);
+            color: white;
+            padding: 4px 16px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            letter-spacing: 1px;
+            margin-bottom: 10px;
+        }
+
+        .intensive-title {
+            font-family: 'Noto Serif TC', serif;
+            font-size: 20px;
+            font-weight: 700;
+            color: var(--primary);
+            margin-bottom: 8px;
+        }
+
+        .intensive-desc {
+            font-size: 14px;
+            color: #92400e;
+            line-height: 1.7;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- HERO -->
+    <section class="hero">
+        <div class="hero-content">
+            <div class="hero-badge">DSE 中文 / 中史 專科補習</div>
+            <h1>助你突破瓶頸<br><span>穩奪 Level 5+</span></h1>
+            <p class="hero-subtitle">
+                資深私人導師 ── 專注 DSE 中文科與中史科教學<br>
+                因材施教，以技巧為本，全程跟進每位學生進度
+            </p>
+            <div class="hero-stats">
+                <div class="hero-stat">
+                    <span class="hero-stat-number">5+</span>
+                    <span class="hero-stat-label">年教學經驗</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">90%</span>
+                    <span class="hero-stat-label">學生達 Lv4+</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">1對1</span>
+                    <span class="hero-stat-label">專屬輔導</span>
+                </div>
+                <div class="hero-stat">
+                    <span class="hero-stat-number">24/7</span>
+                    <span class="hero-stat-label">課後支援</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BANNER -->
+    <div class="trust-banner">
+        <div class="trust-items">
+            <div class="trust-item">
+                <div class="trust-icon green">✓</div>
+                親自編寫筆記及練習
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon blue">★</div>
+                無限課後問書改文
+            </div>
+            <div class="trust-item">
+                <div class="trust-icon gold">♦</div>
+                首堂可享 8 折試堂
+            </div>
+        </div>
+    </div>
+
+    <div class="container">
+
+        <!-- ABOUT TEACHER -->
+        <section class="section fade-in">
+            <div class="section-header">
+                <div class="section-tag">About Tutor</div>
+                <h2 class="section-title">導師簡介</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="about-card">
+                <p class="about-intro">
+                    本人為全職私人補習導師，專攻 DSE 中文科及中史科，擁有多年一對一及小組教學經驗。教學以「技巧先行、理解為本」為核心理念，善於將複雜的考試要求拆解為可操作的答題框架，幫助不同程度的學生找到最適合自己的提分路徑。多年來持續鑽研 DSE 出題趨勢，所有筆記及練習均為本人親自編寫，緊貼最新考評局要求，確保學生所學即所考。
+                </p>
+                <div class="credential-grid">
+                    <div class="credential-item">
+                        <span class="credential-icon">🎓</span>
+                        <span>DSE 中文科及中史科取得優異成績，深諳考評要求</span>
+                    </div>
+                    <div class="credential-item">
+                        <span class="credential-icon">📚</span>
+                        <span>自編完整筆記體系，涵蓋卷一至卷二所有題型</span>
+                    </div>
+                    <div class="credential-item">
+                        <span class="credential-icon">✍️</span>
+                        <span>擅長記敘描寫文章，作文教學尤為突出</span>
+                    </div>
+                    <div class="credential-item">
+                        <span class="credential-icon">📊</span>
+                        <span>緊貼每年 DSE 範圍，持續更新教材內容</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- TEACHING METHODOLOGY -->
+        <section class="section fade-in">
+            <div class="section-header">
+                <div class="section-tag">Methodology</div>
+                <h2 class="section-title">教學流程</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="method-timeline">
+                <div class="method-step">
+                    <div class="method-step-num">Step 01</div>
+                    <div class="method-step-title">診斷評估</div>
+                    <div class="method-step-desc">首堂進行全面能力評估，了解學生的強弱項與學習風格，制定個人化學習方案。</div>
+                </div>
+                <div class="method-step">
+                    <div class="method-step-num">Step 02</div>
+                    <div class="method-step-title">技巧傳授</div>
+                    <div class="method-step-desc">系統教授各卷答題技巧與框架，配合獨家筆記，讓學生掌握拿分要訣。</div>
+                </div>
+                <div class="method-step">
+                    <div class="method-step-num">Step 03</div>
+                    <div class="method-step-title">實戰操練</div>
+                    <div class="method-step-desc">課後提供大量針對性練習，模擬真實考試環境，鞏固所學技巧。</div>
+                </div>
+                <div class="method-step">
+                    <div class="method-step-num">Step 04</div>
+                    <div class="method-step-title">持續跟進</div>
+                    <div class="method-step-desc">WhatsApp / 微信 3 小時內回覆問書，改文改卷最遲 7 日內完成，全程陪伴備考。</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- COURSE: CHINESE -->
+        <section class="section fade-in">
+            <div class="section-header">
+                <div class="section-tag">Courses</div>
+                <h2 class="section-title">課程詳情</h2>
+                <div class="section-divider"></div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-header">
+                    <div class="course-header-left">
+                        <div class="course-icon chinese">📖</div>
+                        <div>
+                            <div class="course-name">DSE 中文科</div>
+                            <div class="course-level">高中中四至中六 ｜ 初中中一至中三</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-body">
+                    <ul class="course-feature-list">
+                        <li><strong>卷一閱讀理解：</strong>涵蓋 12 篇指定範文完整筆記，乙部設有專項答題技巧筆記，拆解各類題型得分關鍵</li>
+                        <li><strong>卷二寫作能力：</strong>提供實用文筆記及技巧、豐富作文素材庫，以及各類型文體寫作筆記（尤其擅長記敘描寫文章指導）</li>
+                        <li><strong>大量課後練習：</strong>每課配備針對性練習，確保學生充分消化課堂所學，穩步提升應試能力</li>
+                        <li><strong>全套自編教材：</strong>所有筆記及練習皆為導師親自編輯整理，緊貼每年 DSE 考評範圍，絕非坊間翻版資料</li>
+                        <li><strong>無限課後支援：</strong>提供無限次課後問書及改文服務 ── 只要你肯交文，我就會幫你改！WhatsApp / 微信問書 3 小時內回覆，改文改卷最遲 7 日內完成</li>
+                    </ul>
+                    <div class="course-highlight">
+                        💡 <strong>導師寄語：</strong>中文科只要精通各種技巧，即使閱讀理解遇到不熟悉的文章，亦能穩定發揮，衝擊高分。無論你是想 aim high 還是希望補底，我都會盡全力助你達到 Level 5 或以上！
+                    </div>
+                </div>
+            </div>
+
+            <div class="course-card">
+                <div class="course-header">
+                    <div class="course-header-left">
+                        <div class="course-icon history">🏛️</div>
+                        <div>
+                            <div class="course-name">DSE 中國歷史科</div>
+                            <div class="course-level">高中中四至中六 ｜ 初中中一至中三</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="course-body">
+                    <ul class="course-feature-list">
+                        <li><strong>卷一全面覆蓋：</strong>每課筆記齊全，系統梳理各朝代重點，配合時間線及因果分析，讓歷史脈絡一目了然</li>
+                        <li><strong>答題技巧精講：</strong>教授各類題型（論述題、資料題、比較題等）的專業答題框架與技巧，全面提升得分能力</li>
+                        <li><strong>卷二策略指導：</strong>專注教授「時代與知識分子」單元課程及筆記 ── 根據歷年 cut-off 分析，此單元是最容易奪取 Level 5 以上的選擇</li>
+                        <li><strong>全套自編教材：</strong>所有筆記及練習皆為導師親自整理編輯，內容精煉實用</li>
+                        <li><strong>無限課後支援：</strong>提供無限次課後諮詢及改卷服務，WhatsApp / 微信問書 3 小時內回覆，改卷最遲 7 日內完成</li>
+                    </ul>
+                    <div class="course-highlight">
+                        💡 <strong>選科建議：</strong>即使你的學校教授其他單元，導師亦建議同學修讀「時代與知識分子」── 根據往年數據分析，此單元的 cut-off 相對較低，是衝擊高分的最佳策略選擇。
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICE PROMISE -->
+        <section class="section fade-in">
+            <div class="section-header">
+                <div class="section-tag">Why Choose Us</div>
+                <h2 class="section-title">六大服務承諾</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="promise-grid">
+                <div class="promise-card">
+                    <div class="promise-emoji">📝</div>
+                    <div class="promise-title">獨家自編教材</div>
+                    <div class="promise-desc">全套筆記及練習親自編寫，緊貼 DSE 最新趨勢</div>
+                </div>
+                <div class="promise-card">
+                    <div class="promise-emoji">💬</div>
+                    <div class="promise-title">3 小時極速回覆</div>
+                    <div class="promise-desc">WhatsApp / 微信問書，保證 3 小時內回覆</div>
+                </div>
+                <div class="promise-card">
+                    <div class="promise-emoji">✏️</div>
+                    <div class="promise-title">7 日改文改卷</div>
+                    <div class="promise-desc">提交作文或試卷，最遲 7 日內批改完成並回饋</div>
+                </div>
+                <div class="promise-card">
+                    <div class="promise-emoji">🎯</div>
+                    <div class="promise-title">因材施教</div>
+                    <div class="promise-desc">根據學生程度制定個人化教學方案，針對弱項重點突破</div>
+                </div>
+                <div class="promise-card">
+                    <div class="promise-emoji">📈</div>
+                    <div class="promise-title">持續追蹤進度</div>
+                    <div class="promise-desc">定期評估學習成效，靈活調整教學策略</div>
+                </div>
+                <div class="promise-card">
+                    <div class="promise-emoji">🤝</div>
+                    <div class="promise-title">無限課後支援</div>
+                    <div class="promise-desc">課後問書改文不限次數，全程陪伴直至考試</div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STUDENT TESTIMONIALS -->
+        <section class="section fade-in">
+            <div class="section-header">
+                <div class="section-tag">Testimonials</div>
+                <h2 class="section-title">學生好評</h2>
+                <div class="section-divider"></div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">老師的筆記真的好有系統，特別是範文部分，每篇都有重點整理同答題框架，溫書效率高咗好多。最感動係每次交作文都好快改好俾我，仲會寫好詳細嘅評語！</p>
+                <div class="testimonial-author">
+                    同學 A ── 中六應屆考生
+                    <span class="testimonial-result">中文 Lv 5</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">本身中史好差，淨係識死背，跟咗老師之後先知原來有咁多答題技巧。老師教嘅「時代與知識分子」單元筆記超正，最後考到自己都唔敢信嘅成績！</p>
+                <div class="testimonial-author">
+                    同學 B ── 中六應屆考生
+                    <span class="testimonial-result">中史 Lv 5*</span>
+                </div>
+            </div>
+            <div class="testimonial-card">
+                <p class="testimonial-text">老師好有耐心，唔識嘅嘢問幾多次都唔會煩，WhatsApp 問書真係好快覆。最鍾意係老師會根據我嘅程度調整教法，唔會一刀切。</p>
+                <div class="testimonial-author">
+                    同學 C ── 中五學生
+                    <span class="testimonial-result">校內成績大幅提升</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- PRICING -->
+        <section class="section fade-in">
+            <div class="pricing-section">
+                <div class="section-header" style="margin-bottom: 24px;">
+                    <div class="section-tag">Pricing</div>
+                    <h2 class="section-title">收費標準</h2>
+                    <div class="section-divider"></div>
+                </div>
+                <table class="pricing-table">
+                    <tr>
+                        <td>中一至中三 ── 中文科 / 中史科</td>
+                        <td>$200<span> /hr</span></td>
+                    </tr>
+                    <tr>
+                        <td>中四 / 中五 ── 中文科 / 中史科</td>
+                        <td>$250<span> /hr</span></td>
+                    </tr>
+                    <tr>
+                        <td>中六應屆考生 ── 衝刺課程</td>
+                        <td>$300<span> /hr</span></td>
+                    </tr>
+                </table>
+                <div class="pricing-notes">
+                    <div class="pricing-note">
+                        <span class="pricing-note-icon">🎁</span>
+                        首堂可享 <strong>8 折</strong> 試堂優惠
+                    </div>
+                    <div class="pricing-note">
+                        <span class="pricing-note-icon">👥</span>
+                        自組小組（3人起）每人 <strong>8 折</strong>
+                    </div>
+                    <div class="pricing-note">
+                        <span class="pricing-note-icon">🕐</span>
+                        線下課每堂 <strong>2 小時起</strong>
+                    </div>
+                    <div class="pricing-note">
+                        <span class="pricing-note-icon">📍</span>
+                        偏遠地區另加 <strong>$30</strong> 車費
+                    </div>
+                </div>
+            </div>
+
+            <div class="intensive-banner">
+                <div class="intensive-badge">中六限定</div>
+                <div class="intensive-title">Intensive 衝刺課程</div>
+                <div class="intensive-desc">
+                    專為中六應屆考生而設，務求在一年內助你奪取 Level 5 或以上！<br>
+                    無論你是想 aim high 衝星，還是希望穩守佳績，導師都會全力配合，<br>
+                    制定最高效的備考策略，陪你走過最關鍵的一年。
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA -->
+        <section class="cta-section fade-in">
+            <div class="cta-box">
+                <div class="cta-title">立即預約試堂，首堂 8 折！</div>
+                <p class="cta-desc">
+                    歡迎家長及同學查詢課程詳情，導師會根據學生情況提供最合適的學習建議。<br>
+                    名額有限，先到先得。
+                </p>
+                <div class="cta-buttons">
+                    <a href="#" class="cta-btn primary">📱 WhatsApp 查詢</a>
+                    <a href="#" class="cta-btn secondary">💬 微信聯絡</a>
+                </div>
+            </div>
+        </section>
+
+    </div>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>所有筆記及練習皆為導師本人親自整理及編輯，版權所有，請勿轉載或翻印。</p>
+        <p class="footer-note">⚠️ 所有教材僅供學生個人學習使用，嚴禁任何形式的轉載、複製或分發。</p>
+    </footer>
+
+    <script>
+        // Intersection Observer for fade-in animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+    </script>
+
+</body>
+</html>
